@@ -1,0 +1,8 @@
+Secrets.xcconfig
+DerivedData/
+.DS_Store
+build/
+*.xcuserdata/
+xcuserdata/
+*.xcuserstate
+mirror/background.gif
